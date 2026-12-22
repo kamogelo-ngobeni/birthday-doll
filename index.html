@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 23 ✨ | 23.12.2003 — 23.12.2026</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Editorial Serif & Clean Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            plum: {
+              950: '#120a05',
+              900: '#1d1008',
+              800: '#321b0d',
+            },
+            champagne: {
+              100: '#fff8f1',
+              200: '#ffead5',
+              300: '#f8c99e',
+              400: '#e8a06c',
+            },
+            gold: {
+              300: '#ffca8a',
+              400: '#fb923c',
+              500: '#f97316',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Warm orange birthday-night palette */
+    body {
+      background-color: #120a05;
+      color: #fff8f1;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Ambient Mesh Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(95px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.45;
+      animation: floatOrb 14s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatOrb {
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+      100% {
+        transform: translate(30px, -40px) scale(1.12);
+      }
+    }
+
+    /* iOS Liquid Glass Surface */
+    .liquid-glass {
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.085) 0%,
+        rgba(255, 255, 255, 0.03) 100%
+      );
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border: 1px solid rgba(255, 248, 241, 0.16);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.55),
+        inset 0 1px 1px rgba(255, 255, 255, 0.25);
+    }
+
+    .liquid-glass-gold {
+      background: linear-gradient(
+        135deg,
+        rgba(251, 146, 60, 0.16) 0%,
+        rgba(249, 115, 22, 0.06) 100%
+      );
+      backdrop-filter: blur(24px) saturate(170%);
+      -webkit-backdrop-filter: blur(24px) saturate(170%);
+      border: 1px solid rgba(255, 202, 138, 0.32);
+      box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.6),
+        inset 0 1px 1px rgba(255, 202, 138, 0.35);
+    }
+
+    /* Shimmer Gradient Text */
+    .gold-shimmer {
+      background: linear-gradient(
+        110deg,
+        #ffead5 15%,
+        #fb923c 45%,
+        #fff8f1 60%,
+        #f97316 85%
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerText 6s linear infinite;
+    }
+
+    @keyframes shimmerText {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    /* Candle Flame Flicker & Smoke Animation */
+    .candle-flame {
+      transform-origin: bottom center;
+      animation: flicker 1.6s ease-in-out infinite alternate;
+      filter: drop-shadow(0 0 14px rgba(255, 190, 70, 0.95));
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    @keyframes flicker {
+      0% {
+        transform: scale(1) rotate(-2deg);
+      }
+      50% {
+        transform: scale(1.07, 0.95) rotate(2deg);
+      }
+      100% {
+        transform: scale(0.96, 1.05) rotate(-1deg);
+      }
+    }
+
+    .smoke-wisp {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .smoke-active .smoke-wisp {
+      animation: riseSmoke 2.8s ease-out forwards;
+    }
+
+    @keyframes riseSmoke {
+      0% {
+        opacity: 0.85;
+        transform: translateY(0) scale(0.7);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-55px) scale(1.8);
+      }
+    }
+
+    /* Envelope Flap Animation */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+    }
+
+    /* Photo Card Hover Polish */
+    .photo-card img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .photo-card:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="relative min-h-screen selection:bg-gold-400 selection:text-plum-950">
+  <!-- Fullscreen Confetti Canvas -->
+  <canvas id="confettiCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+  <!-- Ambient Liquid Orbs -->
+  <div class="ambient-orb w-80 h-80 bg-amber-500/30 top-[-60px] left-[-60px]"></div>
+  <div class="ambient-orb w-96 h-96 bg-orange-500/25 top-[35%] right-[-90px]" style="animation-delay: -5s;"></div>
+  <div class="ambient-orb w-80 h-80 bg-amber-500/25 bottom-[5%] left-[10%]" style="animation-delay: -9s;"></div>
+
+  <!-- Floating Glass Header Bar -->
+  <header class="sticky top-3 z-40 px-4 max-w-4xl mx-auto">
+    <nav class="liquid-glass rounded-full px-4 py-2.5 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 pl-1">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-gold-400 animate-pulse"></span>
+        <span class="text-xs sm:text-sm font-semibold tracking-widest uppercase text-champagne-200">
+          23.12.2026
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- Web Audio Music Box Toggle -->
+        <button
+          id="musicToggleBtn"
+          type="button"
+          class="px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 bg-white/10 hover:bg-white/20 border border-white/15 text-champagne-100 transition active:scale-95"
+          aria-label="Toggle Birthday Music Box"
+        >
+          <span id="musicIcon">🎵</span>
+          <span id="musicLabel">Play Chime</span>
+        </button>
+
+        <!-- Quick Confetti Trigger -->
+        <button
+          id="navConfettiBtn"
+          type="button"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-gradient-to-r from-gold-400 to-champagne-400 text-plum-950 shadow-lg hover:brightness-110 transition active:scale-95"
+        >
+          ✨ Pop Confetti
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10 max-w-4xl mx-auto px-4 pt-8 pb-24 space-y-16 sm:space-y-24">
+
+    <!-- 1. GRAND ENTRANCE HERO SECTION -->
+    <section class="text-center pt-4 sm:pt-8 space-y-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full liquid-glass-gold text-xs sm:text-sm tracking-[0.2em] uppercase text-gold-300 font-medium">
+        <span>23.12.2003</span>
+        <span class="opacity-50">—</span>
+        <span>23.12.2026</span>
+      </div>
+
+      <div class="space-y-3">
+        <p class="text-xs sm:text-sm uppercase tracking-[0.35em] text-champagne-300/80">
+          The Jordan Year Edition
+        </p>
+        <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight leading-[1.05] gold-shimmer">
+          Chapter 23
+        </h1>
+        <p class="font-serif italic text-xl sm:text-3xl text-champagne-200/95">
+          Happy 23rd Birthday, Queen ✨
+        </p>
+      </div>
+
+      <p class="max-w-xl mx-auto text-sm sm:text-base text-champagne-200/75 leading-relaxed px-2">
+        Twenty-three years of radiance, main-character energy, and unforgettable memories. Today the whole world celebrates the icon born on December 23, 2003.
+      </p>
+
+      <!-- Hero Action Buttons -->
+      <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+        <button
+          id="heroCelebrateBtn"
+          type="button"
+          class="px-7 py-3.5 rounded-full font-semibold text-sm sm:text-base bg-gradient-to-r from-gold-300 via-gold-400 to-champagne-400 text-plum-950 shadow-[0_10px_35px_rgba(251,146,60,0.4)] hover:scale-105 transition active:scale-95"
+        >
+          🥂 Celebrate Chapter 23
+        </button>
+        <a
+          href="#gallery"
+          class="px-6 py-3.5 rounded-full font-medium text-sm sm:text-base liquid-glass text-champagne-100 hover:bg-white/15 transition"
+        >
+          View Her Era ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. LIVE "TIME ALIVE" MILESTONE COUNTER -->
+    <section aria-label="Time Alive Milestone Counter" class="space-y-4">
+      <div class="liquid-glass rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-6 border-b border-white/10">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.25em] text-gold-300 font-semibold">
+              Live Milestone Telemetry
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-champagne-100 mt-0.5">
+              23 Years of Pure Magic
+            </h2>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-400/20 px-3 py-1 rounded-full w-fit">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+            Live Since Dec 23, 2003
+          </span>
+        </div>
+
+        <!-- Real-Time Ticking Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6">
+          <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 text-center">
+            <div id="daysCounter" class="font-serif text-2xl sm:text-4xl font-bold text-gold-300">
+              8,401
+            </div>
+            <div class="text-[11px] uppercase tracking-widest text-champagne-300/70 mt-1">
+              Days Iconic
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 text-center">
+            <div id="hoursCounter" class="font-serif text-2xl sm:text-4xl font-bold text-champagne-100">
+              00
+            </div>
+            <div class="text-[11px] uppercase tracking-widest text-champagne-300/70 mt-1">
+              Hours
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 text-center">
+            <div id="minutesCounter" class="font-serif text-2xl sm:text-4xl font-bold text-champagne-100">
+              00
+            </div>
+            <div class="text-[11px] uppercase tracking-widest text-champagne-300/70 mt-1">
+              Minutes
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-4 text-center">
+            <div id="secondsCounter" class="font-serif text-2xl sm:text-4xl font-bold text-gold-400">
+              00
+            </div>
+            <div class="text-[11px] uppercase tracking-widest text-champagne-300/70 mt-1">
+              Seconds
+            </div>
+          </div>
+        </div>
+
+        <!-- Fun Milestone Stats Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5">
+          <div class="rounded-2xl bg-plum-950/50 border border-white/10 px-4 py-3 flex items-center justify-between">
+            <span class="text-xs text-champagne-300/80">💓 Heartbeats</span>
+            <span id="heartbeatsStat" class="text-sm font-semibold text-gold-300">~967.8M</span>
+          </div>
+          <div class="rounded-2xl bg-plum-950/50 border border-white/10 px-4 py-3 flex items-center justify-between">
+            <span class="text-xs text-champagne-300/80">🌅 Golden Sunsets</span>
+            <span id="sunsetsStat" class="text-sm font-semibold text-champagne-100">8,401</span>
+          </div>
+          <div class="rounded-2xl bg-plum-950/50 border border-white/10 px-4 py-3 flex items-center justify-between">
+            <span class="text-xs text-champagne-300/80">✨ Unmatched Glow</span>
+            <span class="text-sm font-semibold text-gold-300">100% Certified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE PHOTO SHOWCASE & LIGHTBOX -->
+    <section id="gallery" class="space-y-6">
+      <div class="text-center space-y-2">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-300 font-semibold">
+          Editorial Lookbook
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-champagne-100">
+          23 &amp; Unstoppable
+        </h2>
+        <p class="text-xs sm:text-sm text-champagne-300/75">
+          Tap any frame to view full-screen portrait
+        </p>
+      </div>
+
+      <!-- Staggered Liquid-Glass Polaroid Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 items-start">
+
+        <!-- Photo 1: WhatsApp Image 2026-12-22 at 21.12.53.jpeg -->
+        <article
+          class="photo-card liquid-glass rounded-3xl p-3.5 sm:p-4 cursor-pointer group transition duration-300 hover:-translate-y-1.5"
+          data-src="WhatsApp Image 2026-12-22 at 21.12.53.jpeg"
+          data-title="Unmatched Glow ✨"
+          data-caption="Serving effortless beauty, crown beaded to perfection."
+        >
+          <div class="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-plum-900">
+            <img
+              src="WhatsApp Image 2026-12-22 at 21.12.53.jpeg"
+              alt="Birthday portrait showing intricate braided hairstyle with beads"
+              class="w-full h-full object-cover object-center"
+              onerror="this.src='https://placehold.co/600x800/321b0d/f97316?text=Unmatched+Glow'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/75 via-transparent to-transparent opacity-80"></div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-medium bg-black/45 backdrop-blur-md border border-white/15 text-gold-300">
+              01 / 02
+            </span>
+          </div>
+          <div class="pt-3.5 px-1 flex items-center justify-between">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-champagne-100">Unmatched Glow ✨</h3>
+              <p class="text-xs text-champagne-300/75">Crown beaded, grace unmatched</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs group-hover:bg-gold-400 group-hover:text-plum-950 transition">
+              ⤢
+            </span>
+          </div>
+        </article>
+
+        <!-- Photo 2: WhatsApp Image 2026-12-22 at 21.12.50.jpeg (Staggered down on desktop) -->
+        <article
+          class="photo-card liquid-glass rounded-3xl p-3.5 sm:p-4 sm:mt-10 cursor-pointer group transition duration-300 hover:-translate-y-1.5"
+          data-src="WhatsApp Image 2026-12-22 at 21.12.50.jpeg"
+          data-title="Main Character Energy 💋"
+          data-caption="Playful, bold, and owning every room she steps into."
+        >
+          <div class="relative aspect-[3/4] w-full overflow-hidden rounded-2xl bg-plum-900">
+            <img
+              src="WhatsApp Image 2026-12-22 at 21.12.50.jpeg"
+              alt="Playful close-up birthday portrait"
+              class="w-full h-full object-cover object-top"
+              onerror="this.src='https://placehold.co/600x800/321b0d/f97316?text=Main+Character+Energy'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-plum-950/75 via-transparent to-transparent opacity-80"></div>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-medium bg-black/45 backdrop-blur-md border border-white/15 text-gold-300">
+              02 / 02
+            </span>
+          </div>
+          <div class="pt-3.5 px-1 flex items-center justify-between">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-champagne-100">Main Character Energy 💋</h3>
+              <p class="text-xs text-champagne-300/75">Iconic attitude, 10/10 always</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs group-hover:bg-gold-400 group-hover:text-plum-950 transition">
+              ⤢
+            </span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE BIRTHDAY CAKE & MAKE-A-WISH CANDLE -->
+    <section aria-label="Make a Birthday Wish" class="liquid-glass-gold rounded-3xl p-6 sm:p-10 text-center space-y-6 relative overflow-hidden">
+      <div class="space-y-1.5">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-300 font-semibold">
+          Birthday Ritual
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-champagne-100">
+          Make Your 23rd Wish
+        </h2>
+        <p id="wishInstruction" class="text-xs sm:text-sm text-champagne-200/80 max-w-md mx-auto">
+          Close your eyes, picture your biggest dream for Chapter 23, and tap the flame to blow out the candle.
+        </p>
+      </div>
+
+      <!-- Custom SVG Minimalist Luxury Cake & "23" Gold Candle -->
+      <div id="cakeStage" class="relative mx-auto w-56 h-56 flex items-center justify-center cursor-pointer select-none group" role="button" tabindex="0" aria-label="Blow out birthday candle">
+        <svg viewBox="0 0 220 220" class="w-full h-full overflow-visible">
+          <!-- Ambient Glow Behind Flame -->
+          <circle id="flameGlow" cx="110" cy="52" r="34" fill="url(#glowGrad)" class="transition-opacity duration-500" />
+
+          <!-- Smoke Wisps (Hidden until blown out) -->
+          <g id="smokeGroup">
+            <circle class="smoke-wisp" cx="108" cy="58" r="5" fill="#e5e7eb" />
+            <circle class="smoke-wisp" cx="114" cy="52" r="7" fill="#d1d5db" style="animation-delay: 0.2s;" />
+            <circle class="smoke-wisp" cx="106" cy="46" r="6" fill="#f3f4f6" style="animation-delay: 0.4s;" />
+          </g>
+
+          <!-- Flickering Flame -->
+          <g id="flameGroup" class="candle-flame">
+            <path
+              d="M110 26 C120 42, 123 54, 110 62 C97 54, 100 42, 110 26 Z"
+              fill="url(#flameOuter)"
+            />
+            <path
+              d="M110 38 C115 47, 116 54, 110 59 C104 54, 105 47, 110 38 Z"
+              fill="#fffbeb"
+            />
+          </g>
+
+          <!-- Candle Wick -->
+          <rect x="108.5" y="61" width="3" height="8" rx="1.5" fill="#3f3f46" />
+
+          <!-- Gold Striped Candle Body -->
+          <rect x="102" y="69" width="16" height="44" rx="5" fill="url(#candleGold)" />
+          <path d="M102 80 L118 74 M102 92 L118 86 M102 104 L118 98" stroke="#fff7ed" stroke-width="2" stroke-opacity="0.65" />
+
+          <!-- Top Cake Tier -->
+          <rect x="58" y="113" width="104" height="36" rx="14" fill="url(#cakeTopGrad)" stroke="rgba(255,255,255,0.25)" stroke-width="1" />
+          <!-- Frosting Drip -->
+          <path
+            d="M58 123 Q68 135 78 124 Q88 138 98 124 Q110 137 122 124 Q133 136 144 124 Q153 134 162 123 L162 118 Q162 113 150 113 L70 113 Q58 113 58 118 Z"
+            fill="#fdf6f0"
+          />
+
+          <!-- Bottom Cake Tier -->
+          <rect x="38" y="146" width="144" height="44" rx="16" fill="url(#cakeBottomGrad)" stroke="rgba(249,223,162,0.35)" stroke-width="1" />
+
+          <!-- "23" Gold Emblem on Cake -->
+          <text
+            x="110"
+            y="175"
+            text-anchor="middle"
+            fill="#f9dfa2"
+            font-family="'Playfair Display', serif"
+            font-weight="700"
+            font-size="22"
+            letter-spacing="2"
+          >
+            23
+          </text>
+
+          <!-- Luxury Cake Stand Plate -->
+          <rect x="24" y="190" width="172" height="8" rx="4" fill="url(#candleGold)" />
+
+          <defs>
+            <radialGradient id="glowGrad">
+              <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55" />
+              <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="flameOuter" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fde047" />
+              <stop offset="60%" stop-color="#f97316" />
+              <stop offset="100%" stop-color="#ef4444" />
+            </linearGradient>
+            <linearGradient id="candleGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f9dfa2" />
+              <stop offset="50%" stop-color="#dba33e" />
+              <stop offset="100%" stop-color="#b47b22" />
+            </linearGradient>
+            <linearGradient id="cakeTopGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ecc8ad" />
+              <stop offset="100%" stop-color="#c98a63" />
+            </linearGradient>
+            <linearGradient id="cakeBottomGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3b1d54" />
+              <stop offset="100%" stop-color="#1e0d2e" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Candle Status & Re-light Control -->
+      <div class="space-y-3">
+        <div id="wishGrantedBanner" class="hidden rounded-2xl bg-plum-950/60 border border-gold-300/30 p-4 max-w-md mx-auto">
+          <p class="font-serif italic text-lg text-gold-300">
+            ✨ Wish Sent to the Universe! ✨
+          </p>
+          <p class="text-xs sm:text-sm text-champagne-100/85 mt-1">
+            May every single goal, prayer, and dream you have for 23 unfold effortlessly.
+          </p>
+        </div>
+
+        <button
+          id="candleActionBtn"
+          type="button"
+          class="px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 border border-gold-300/40 text-gold-300 transition active:scale-95"
+        >
+          🌬️ Blow Out Candle
+        </button>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE BIRTHDAY ENVELOPE & PERSONAL WISH NOTE -->
+    <section aria-label="Birthday Letter and Wish" class="space-y-6">
+      <div class="text-center space-y-1.5">
+        <span class="text-[11px] uppercase tracking-[0.28em] text-gold-300 font-semibold">
+          A Toast To You
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-champagne-100">
+          Sealed With Love
+        </h2>
+      </div>
+
+      <!-- Interactive Sealed Glass Envelope -->
+      <div id="envelopeWrapper" class="max-w-xl mx-auto">
+        <!-- Closed Envelope Card -->
+        <div
+          id="closedEnvelope"
+          role="button"
+          tabindex="0"
+          class="liquid-glass rounded-3xl p-8 sm:p-10 text-center cursor-pointer relative overflow-hidden group transition hover:border-gold-300/45"
+        >
+          <!-- Decorative Envelope Flap Lines -->
+          <div class="envelope-flap absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-white/10 to-transparent border-b border-white/10 pointer-events-none"></div>
+
+          <div class="relative z-10 space-y-4 pt-4">
+            <!-- Wax Seal Button -->
+            <div class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-amber-700 flex items-center justify-center shadow-[0_0_30px_rgba(251,146,60,0.5)] group-hover:scale-110 transition">
+              <span class="font-serif font-bold text-xl text-plum-950">23</span>
+            </div>
+
+            <div class="space-y-1">
+              <h3 class="font-serif text-2xl font-bold text-champagne-100">
+                For the Birthday Girl
+              </h3>
+              <p class="text-xs sm:text-sm text-champagne-300/75">
+                Tap the gold seal to open your birthday letter
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Revealed Letter Card -->
+        <div id="openedLetter" class="hidden liquid-glass rounded-3xl p-6 sm:p-10 space-y-6 border border-gold-300/30">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.25em] text-gold-300">December 23, 2026</p>
+              <h3 class="font-serif text-2xl font-bold text-champagne-100">Happy 23rd Birthday! 🥂</h3>
+            </div>
+            <button
+              id="closeLetterBtn"
+              type="button"
+              class="text-xs px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-champagne-200 transition"
+            >
+              Seal Letter
+            </button>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-base text-champagne-100/90 leading-relaxed font-light">
+            <p>
+              To the girl who brings warmth, laughter, and undeniable light wherever she goes — welcome to <strong class="font-semibold text-gold-300">Chapter 23</strong>!
+            </p>
+            <p>
+              Watching you grow, shine, and step into your power over the years has been nothing short of inspiring. From December 23, 2003 to right now, you have turned every season into something memorable.
+            </p>
+            <p>
+              May 23 bring you soft mornings, big wins, passport stamps, endless peace, and love that matches the incredible energy you pour into everyone around you.
+            </p>
+            <p class="font-serif italic text-lg text-gold-300 pt-1">
+              Cheers to your Jordan Year — own every single second of it. ✨
+            </p>
+          </div>
+
+          <!-- Interactive "Write & Lock In Your Chapter 23 Wish" Card -->
+          <div class="pt-4 border-t border-white/10 space-y-3">
+            <label for="personalWishInput" class="block text-xs uppercase tracking-widest text-champagne-300/80">
+              ✨ Write Your Own Chapter 23 Manifestation
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input
+                id="personalWishInput"
+                type="text"
+                maxlength="140"
+                placeholder="e.g., Travel more, peace of mind, leveling up..."
+                class="flex-1 rounded-2xl bg-plum-950/70 border border-white/15 px-4 py-3 text-sm text-champagne-100 placeholder:text-champagne-300/40 focus:outline-none focus:border-gold-400"
+              />
+              <button
+                id="saveWishBtn"
+                type="button"
+                class="px-5 py-3 rounded-2xl font-semibold text-xs sm:text-sm bg-gradient-to-r from-gold-400 to-champagne-400 text-plum-950 hover:brightness-110 transition active:scale-95 shrink-0"
+              >
+                Lock It In ✨
+              </button>
+            </div>
+            <p id="savedWishDisplay" class="hidden text-xs sm:text-sm text-gold-300 bg-gold-400/10 border border-gold-300/25 rounded-xl px-4 py-2.5"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center pt-6 pb-8 space-y-2 border-t border-white/10">
+      <p class="font-serif italic text-lg text-champagne-200">
+        Made with love for your 23rd Birthday • 23.12.2026
+      </p>
+      <p class="text-xs text-champagne-300/50">
+        Born 23.12.2003 • Forever Iconic
+      </p>
+    </footer>
+  </main>
+
+  <!-- Fullscreen Photo Lightbox Modal -->
+  <div
+    id="photoLightbox"
+    class="fixed inset-0 z-50 hidden bg-plum-950/90 backdrop-blur-xl flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="relative max-w-lg w-full liquid-glass rounded-3xl p-3 sm:p-4 space-y-3">
+      <button
+        id="closeLightboxBtn"
+        type="button"
+        class="absolute top-6 right-6 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-black/80 text-white border border-white/20 flex items-center justify-center text-lg transition"
+        aria-label="Close full-screen photo"
+      >
+        ✕
+      </button>
+      <div class="w-full max-h-[72vh] overflow-hidden rounded-2xl bg-plum-900">
+        <img
+          id="lightboxImg"
+          src=""
+          alt="Full screen portrait"
+          class="w-full h-full max-h-[72vh] object-contain mx-auto"
+        />
+      </div>
+      <div class="px-2 pb-1 text-center">
+        <h3 id="lightboxTitle" class="font-serif text-xl font-bold text-gold-300"></h3>
+        <p id="lightboxCaption" class="text-xs sm:text-sm text-champagne-200/80 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* =========================================================
+         1. LIVE "TIME ALIVE" MILESTONE COUNTER (Since Dec 23, 2003)
+         ========================================================= */
+      const birthDate = new Date('2003-12-23T00:00:00');
+      const daysEl = document.getElementById('daysCounter');
+      const hoursEl = document.getElementById('hoursCounter');
+      const minutesEl = document.getElementById('minutesCounter');
+      const secondsEl = document.getElementById('secondsCounter');
+      const heartbeatsEl = document.getElementById('heartbeatsStat');
+      const sunsetsEl = document.getElementById('sunsetsStat');
+
+      function updateMilestoneClock() {
+        const now = new Date();
+        const diffMs = Math.max(0, now - birthDate);
+
+        const totalSeconds = Math.floor(diffMs / 1000);
+        const totalMinutes = Math.floor(totalSeconds / 60);
+        const totalHours = Math.floor(totalMinutes / 60);
+        const totalDays = Math.floor(totalHours / 24);
+
+        const remHours = totalHours % 24;
+        const remMinutes = totalMinutes % 60;
+        const remSeconds = totalSeconds % 60;
+
+        daysEl.textContent = totalDays.toLocaleString();
+        hoursEl.textContent = String(remHours).padStart(2, '0');
+        minutesEl.textContent = String(remMinutes).padStart(2, '0');
+        secondsEl.textContent = String(remSeconds).padStart(2, '0');
+
+        // Approx ~80 bpm average over lifetime
+        const estHeartbeats = (totalMinutes * 80) / 1_000_000;
+        heartbeatsEl.textContent = `~${estHeartbeats.toFixed(1)}M`;
+        sunsetsEl.textContent = totalDays.toLocaleString();
+      }
+
+      updateMilestoneClock();
+      setInterval(updateMilestoneClock, 1000);
+
+      /* =========================================================
+         2. HTML5 CANVAS LUXURY CONFETTI ENGINE
+         ========================================================= */
+      const canvas = document.getElementById('confettiCanvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let animationId = null;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      const palette = ['#ffca8a', '#fb923c', '#f8c99e', '#f97316', '#fff8f1', '#e8a06c'];
+
+      function launchConfetti(count = 130, originY = 0.55) {
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.random() * Math.PI) - Math.PI; // upward fan
+          const speed = 6 + Math.random() * 11;
+          particles.push({
+            x: canvas.width * (0.2 + Math.random() * 0.6),
+            y: canvas.height * originY,
+            vx: Math.cos(angle) * speed * (Math.random() < 0.5 ? 1 : -1) + (Math.random() - 0.5) * 6,
+            vy: Math.sin(angle) * speed - Math.random() * 4,
+            size: 5 + Math.random() * 6,
+            color: palette[Math.floor(Math.random() * palette.length)],
+            rotation: Math.random() * 360,
+            rotationSpeed: (Math.random() - 0.5) * 12,
+            gravity: 0.22 + Math.random() * 0.1,
+            drag: 0.985,
+            alpha: 1,
+            shape: Math.random() > 0.35 ? 'rect' : 'circle',
+          });
+        }
+        if (!animationId) {
+          animateConfetti();
+        }
+      }
+
+      function animateConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
+          p.vx *= p.drag;
+          p.vy += p.gravity;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rotation += p.rotationSpeed;
+          if (p.y > canvas.height * 0.85) {
+            p.alpha -= 0.02;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rotation * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+
+          if (p.shape === 'rect') {
+            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+          } else {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        });
+
+        particles = particles.filter((p) => p.alpha > 0 && p.y < canvas.height + 30);
+
+        if (particles.length > 0) {
+          animationId = requestAnimationFrame(animateConfetti);
+        } else {
+          animationId = null;
+        }
+      }
+
+      // Trigger celebratory burst on initial arrival & buttons
+      setTimeout(() => launchConfetti(110, 0.45), 450);
+
+      document.getElementById('heroCelebrateBtn').addEventListener('click', () => {
+        launchConfetti(170, 0.55);
+      });
+      document.getElementById('navConfettiBtn').addEventListener('click', () => {
+        launchConfetti(120, 0.35);
+      });
+
+      /* =========================================================
+         3. INTERACTIVE PHOTO LIGHTBOX
+         ========================================================= */
+      const lightbox = document.getElementById('photoLightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+
+      document.querySelectorAll('.photo-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          lightboxImg.src = card.dataset.src;
+          lightboxTitle.textContent = card.dataset.title;
+          lightboxCaption.textContent = card.dataset.caption;
+          lightbox.classList.remove('hidden');
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+      }
+
+      closeLightboxBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      /* =========================================================
+         4. INTERACTIVE BIRTHDAY CANDLE (BLOW OUT / RELIGHT)
+         ========================================================= */
+      const cakeStage = document.getElementById('cakeStage');
+      const flameGroup = document.getElementById('flameGroup');
+      const flameGlow = document.getElementById('flameGlow');
+      const smokeGroup = document.getElementById('smokeGroup');
+      const candleActionBtn = document.getElementById('candleActionBtn');
+      const wishGrantedBanner = document.getElementById('wishGrantedBanner');
+      const wishInstruction = document.getElementById('wishInstruction');
+      let candleLit = true;
+
+      function toggleCandle() {
+        if (candleLit) {
+          // Blow out candle
+          candleLit = false;
+          flameGroup.style.opacity = '0';
+          flameGroup.style.transform = 'scale(0.2)';
+          flameGlow.style.opacity = '0';
+
+          // Trigger smoke animation
+          smokeGroup.classList.remove('smoke-active');
+          void smokeGroup.offsetWidth; // force reflow
+          smokeGroup.classList.add('smoke-active');
+
+          wishGrantedBanner.classList.remove('hidden');
+          wishInstruction.textContent = 'Your 23rd birthday wish has been released into the stars!';
+          candleActionBtn.textContent = '🔥 Relight Candle';
+
+          // Celebration shower
+          launchConfetti(180, 0.5);
+        } else {
+          // Relight candle
+          candleLit = true;
+          flameGroup.style.opacity = '1';
+          flameGroup.style.transform = 'scale(1)';
+          flameGlow.style.opacity = '1';
+          smokeGroup.classList.remove('smoke-active');
+
+          wishGrantedBanner.classList.add('hidden');
+          wishInstruction.textContent = 'Close your eyes, picture your biggest dream for Chapter 23, and tap the flame to blow out the candle.';
+          candleActionBtn.textContent = '🌬️ Blow Out Candle';
+        }
+      }
+
+      cakeStage.addEventListener('click', toggleCandle);
+      candleActionBtn.addEventListener('click', toggleCandle);
+
+      /* =========================================================
+         5. INTERACTIVE BIRTHDAY ENVELOPE & WISH LOCKER
+         ========================================================= */
+      const closedEnvelope = document.getElementById('closedEnvelope');
+      const openedLetter = document.getElementById('openedLetter');
+      const closeLetterBtn = document.getElementById('closeLetterBtn');
+
+      closedEnvelope.addEventListener('click', () => {
+        closedEnvelope.classList.add('envelope-open');
+        setTimeout(() => {
+          closedEnvelope.classList.add('hidden');
+          openedLetter.classList.remove('hidden');
+          launchConfetti(90, 0.6);
+        }, 320);
+      });
+
+      closeLetterBtn.addEventListener('click', () => {
+        openedLetter.classList.add('hidden');
+        closedEnvelope.classList.remove('hidden', 'envelope-open');
+      });
+
+      // Interactive Manifestation Saver
+      const personalWishInput = document.getElementById('personalWishInput');
+      const saveWishBtn = document.getElementById('saveWishBtn');
+      const savedWishDisplay = document.getElementById('savedWishDisplay');
+
+      saveWishBtn.addEventListener('click', () => {
+        const val = personalWishInput.value.trim();
+        if (!val) {
+          personalWishInput.focus();
+          return;
+        }
+        savedWishDisplay.textContent = `🌟 Locked in for Chapter 23: "${val}"`;
+        savedWishDisplay.classList.remove('hidden');
+        personalWishInput.value = '';
+        launchConfetti(100, 0.65);
+      });
+
+      /* =========================================================
+         6. AMBIENT WEB AUDIO MUSIC-BOX "HAPPY BIRTHDAY" SYNTH
+         ========================================================= */
+      const musicToggleBtn = document.getElementById('musicToggleBtn');
+      const musicIcon = document.getElementById('musicIcon');
+      const musicLabel = document.getElementById('musicLabel');
+      let audioCtx = null;
+      let isPlaying = false;
+      let melodyTimer = null;
+
+      // Happy Birthday melody notes (Hz) & durations (beats)
+      const melody = [
+        [261.63, 0.75], [261.63, 0.25], [293.66, 1], [261.63, 1], [349.23, 1], [329.63, 2],
+        [261.63, 0.75], [261.63, 0.25], [293.66, 1], [261.63, 1], [392.00, 1], [349.23, 2],
+        [261.63, 0.75], [261.63, 0.25], [523.25, 1], [440.00, 1], [349.23, 1], [329.63, 1], [293.66, 2],
+        [466.16, 0.75], [466.16, 0.25], [440.00, 1], [349.23, 1], [392.00, 1], [349.23, 2.2]
+      ];
+
+      function playNote(freq, durationSec) {
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        // Warm celesta / music-box timbre
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        overtone.type = 'triangle';
+        overtone.frequency.setValueAtTime(freq * 2, now);
+
+        const overtoneGain = audioCtx.createGain();
+        overtoneGain.gain.setValueAtTime(0.03, now);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.exponentialRampToValueAtTime(0.14, now + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec * 1.35);
+
+        osc.connect(gain);
+        overtone.connect(overtoneGain);
+        overtoneGain.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + durationSec * 1.4);
+        overtone.stop(now + durationSec * 1.4);
+      }
+
+      function scheduleMelodyLoop(index = 0) {
+        if (!isPlaying) return;
+        const [freq, beats] = melody[index];
+        const beatDurationMs = 430;
+        playNote(freq, (beats * beatDurationMs) / 1000);
+
+        const nextIndex = (index + 1) % melody.length;
+        const pauseExtra = nextIndex === 0 ? 1200 : 0;
+        melodyTimer = setTimeout(() => scheduleMelodyLoop(nextIndex), beats * beatDurationMs + pauseExtra);
+      }
+
+      musicToggleBtn.addEventListener('click', () => {
+        if (!isPlaying) {
+          if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+          isPlaying = true;
+          musicIcon.textContent = '🎶';
+          musicLabel.textContent = 'Pause Chime';
+          scheduleMelodyLoop(0);
+        } else {
+          isPlaying = false;
+          clearTimeout(melodyTimer);
+          musicIcon.textContent = '🎵';
+          musicLabel.textContent = 'Play Chime';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
